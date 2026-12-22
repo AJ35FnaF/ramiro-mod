@@ -108,7 +108,7 @@ public final class Abilities {
         Vec3 flat = new Vec3(look.x, 0, look.z).normalize();
         LAUNCHED.put(t.getUUID(), new Launch(t));
         t.setDeltaMovement(flat.x * 3.2, 1.4, flat.z * 3.2);
-        t.hurtMarked = true;
+        t.hasImpulse = true;
         if (t instanceof ServerPlayer sp) sp.connection.send(new ClientboundSetEntityMotionPacket(sp));
         level.sendParticles(ParticleTypes.SONIC_BOOM, t.getX(), t.getY() + t.getBbHeight() / 2, t.getZ(), 1, 0, 0, 0, 0);
         level.playSound(null, t.getX(), t.getY(), t.getZ(), SoundEvents.WARDEN_SONIC_BOOM, SoundSource.PLAYERS, 1.5F, 1.4F);
