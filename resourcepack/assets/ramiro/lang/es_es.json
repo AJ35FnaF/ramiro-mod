@@ -1,0 +1,15 @@
+{
+  "ability.ramiro.disintegration": "Desintegración",
+  "ability.ramiro.sonic_whistle": "Silbido Sónico",
+  "ability.ramiro.math_elimination": "Eliminación Matemática",
+  "ability.ramiro.sonic_punch": "Puñetazo Sónico",
+  "screen.ramiro.title": "Habilidades de Ramiro",
+  "key.ramiro.menu": "Menú de Ramiro",
+  "key.ramiro.menu_numpad": "Menú de Ramiro (teclado numérico)",
+  "key.ramiro.menu_es": "Menú de Ramiro (tecla + española)",
+  "command.ramiro.granted": "%s ahora es Ramiro",
+  "command.ramiro.cleared": "%s ya no es Ramiro",
+  "subtitles.ramiro.sonic_whistle": "Silbido agudo",
+  "death.attack.ramiro.erase": "%1$s fue borrado por %2$s",
+  "death.attack.ramiro.sonic": "%1$s fue reventado por %2$s"
+}

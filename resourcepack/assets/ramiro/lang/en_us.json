@@ -1,0 +1,15 @@
+{
+  "ability.ramiro.disintegration": "Disintegration",
+  "ability.ramiro.sonic_whistle": "Sonic Whistle",
+  "ability.ramiro.math_elimination": "Mathematical Elimination",
+  "ability.ramiro.sonic_punch": "Sonic Punch",
+  "screen.ramiro.title": "Ramiro's abilities",
+  "key.ramiro.menu": "Ramiro menu",
+  "key.ramiro.menu_numpad": "Ramiro menu (numpad)",
+  "key.ramiro.menu_es": "Ramiro menu (Spanish + key)",
+  "command.ramiro.granted": "%s is now Ramiro",
+  "command.ramiro.cleared": "%s is no longer Ramiro",
+  "subtitles.ramiro.sonic_whistle": "Sharp whistle",
+  "death.attack.ramiro.erase": "%1$s was erased by %2$s",
+  "death.attack.ramiro.sonic": "%1$s was punched out by %2$s"
+}
