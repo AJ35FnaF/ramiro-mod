@@ -45,6 +45,6 @@ public class RamiroClient implements ClientModInitializer {
             }
             ClientState.tick(mc);
         });
-        HudElementRegistry.addLast(RamiroMod.id("overlay"), (graphics, deltaTracker) -> Overlay.draw(graphics));
+       HudElementRegistry.addLast(RamiroMod.id("overlay"), (graphics, deltaTracker) -> Overlay.draw(graphics, deltaTracker));
     }
 }
